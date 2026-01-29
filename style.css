@@ -1,0 +1,352 @@
+/* --- 1. VARIABLES (Nueva Paleta "Slate Moderno") --- */
+:root {
+    /* Fondo general: Un gris azulado oscuro, no negro */
+    --bg-color: #1e293b;        
+    
+    /* Encabezado: Un tono más oscuro para diferenciarlo */
+    --header-bg: #0f172a;       
+    
+    /* Tarjetas: Un poco más claras que el fondo para que "floten" */
+    --card-bg: #334155;         
+    
+    /* Textos */
+    --text-main: #f1f5f9;       /* Blanco humo (no quema los ojos) */
+    --text-secondary: #94a3b8;  /* Gris suave para detalles */
+    
+    /* Acento: Un cian/turquesa que combina perfecto con el gris azulado */
+    --accent-color: #38bdf8;    
+    --hover-color: #0ea5e9;     
+    
+    --font-stack: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* --- 2. ESTILOS GENERALES --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    font-family: var(--font-stack);
+    line-height: 1.6;
+    /* Quitamos el padding del body para que el header toque los bordes */
+    padding: 0; 
+}
+
+/* --- 3. ENCABEZADO (Ahora con color propio) --- */
+header {
+    background-color: var(--header-bg); /* Color de fondo distinto */
+    text-align: center;
+    padding: 60px 20px 50px;
+    border-bottom: 4px solid var(--card-bg); /* Línea sutil de separación */
+    margin-bottom: 40px; /* Espacio para separar del contenido */
+}
+
+header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+    color: var(--accent-color); /* Tu nombre ahora destaca en color */
+}
+
+header h2 {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+nav a {
+    color: var(--text-main);
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border: 1px solid transparent;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: rgba(56, 189, 248, 0.1); /* Fondo sutil al pasar mouse */
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+}
+
+/* Quitamos el <hr> porque el header ya tiene borde y color */
+hr { display: none; }
+
+/* --- 4. SECCIONES (Contenedor) --- */
+section {
+    max-width: 900px;
+    margin: 0 auto 60px; /* Más espacio entre secciones */
+    padding: 0 20px;     /* Margen lateral para móviles */
+}
+
+h3 {
+    color: var(--accent-color);
+    border-left: 4px solid var(--accent-color); /* Línea lateral moderna */
+    border-bottom: none; /* Quitamos la línea de abajo antigua */
+    padding-left: 15px;
+    font-size: 1.6rem;
+    margin-bottom: 25px;
+}
+
+ul {
+    list-style: none; /* Quitamos los puntos clásicos */
+}
+
+li {
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 20px;
+}
+
+/* Creamos nuestros propios puntos de lista personalizados */
+li::before {
+    content: "▹"; 
+    color: var(--accent-color);
+    position: absolute;
+    left: 0;
+}
+
+/* --- 5. TARJETAS DE PROYECTOS --- */
+#proyectos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    gap: 25px;
+}
+
+.proyecto {
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: 12px; /* Bordes más redondeados */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Sombra suave */
+    border: 1px solid transparent; /* Para que la transición de borde no salte */
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.proyecto:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+    border-color: var(--accent-color); /* Borde de color al pasar mouse */
+}
+
+.proyecto h4 {
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+    color: #fff;
+}
+
+.proyecto p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+.proyecto a {
+    display: inline-block;
+    background-color: var(--bg-color); /* Botón oscuro sobre tarjeta clara */
+    color: var(--accent-color);
+    border: 1px solid var(--accent-color);
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.proyecto a:hover {
+    background-color: var(--accent-color);
+    color: var(--bg-color); /* Texto oscuro para contraste */
+}
+
+/* --- 6. PIE DE PÁGINA --- */
+footer {
+    text-align: center;
+    padding: 40px 0;
+    background-color: var(--header-bg); /* Mismo color que el header */
+    color: var(--text-secondary);
+    margin-top: 50px;
+    border-top: 1px solid var(--card-bg);
+}
+
+@media (max-width: 600px) {
+    header h1 { font-size: 2.2rem; }
+    nav { display: flex; flex-direction: column; gap: 15px; }
+}
+/* --- CONTENEDOR DE BOTONES (Flexible) --- */
+.botones-container {
+    display: flex;
+    gap: 8px; /* Espacio un poco más pequeño entre botones */
+    flex-wrap: wrap; /* Permite que los botones bajen si no caben */
+    margin-top: auto;
+}
+
+/* Ajuste general para todos los botones dentro de las tarjetas */
+.botones-container a, 
+.botones-container button {
+    flex: 1; /* Intentan ocupar el mismo ancho */
+    padding: 8px 5px; /* Menos relleno lateral para que quepan 3 */
+    font-size: 0.85rem; /* Texto ligeramente más pequeño */
+    white-space: nowrap; /* Evita que el texto se parta en dos líneas */
+    min-width: 80px; /* Ancho mínimo para que no se aplasten */
+}
+
+/* --- ESTILOS ESPECÍFICOS DE CADA BOTÓN --- */
+
+/* 1. Botón Código (Borde simple) */
+.btn-codigo {
+    background-color: transparent;
+    color: var(--text-main);
+    border: 1px solid var(--text-secondary);
+    border-radius: 6px;
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+.btn-codigo:hover {
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+}
+
+/* 2. Botón Imágenes (Color Ámbar/Amarillo para destacar) */
+.btn-imagenes {
+    background-color: transparent;
+    color: var(--text-main);
+    border: 1px solid #f59e0b; 
+    border-radius: 6px;
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+.btn-imagenes:hover {
+    background-color: #f59e0b;
+    color: #1e293b; /* Texto oscuro al pasar mouse */
+}
+
+/* 3. Botón Detalles (Sólido - El más importante) */
+.btn-detalles {
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+.btn-detalles:hover {
+    background-color: var(--hover-color);
+    transform: translateY(-2px);
+}
+
+/* --- VENTANA MODAL (POP-UP) --- */
+.modal {
+    display: none; /* Oculto por defecto */
+    position: fixed; 
+    z-index: 1000; /* Encima de todo */
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    background-color: rgba(0,0,0,0.8); /* Fondo negro semitransparente */
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 0.3s;
+}
+
+.modal-content {
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid var(--accent-color);
+    width: 90%;
+    max-width: 500px; /* Ancho máximo */
+    position: relative;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+.modal-content h2 {
+    color: var(--accent-color);
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+.modal-content ul {
+    margin-left: 20px;
+    color: var(--text-main);
+}
+
+.modal-content li {
+    margin-bottom: 10px;
+}
+
+/* Botón de cerrar (X) */
+.close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    color: var(--text-secondary);
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.close:hover {
+    color: var(--accent-color);
+}
+
+/* Animación de entrada suave */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+/* --- ESTILOS DE LA FOTO DE PERFIL --- */
+
+.header-content {
+    display: flex; /* Pone la foto al lado del texto */
+    align-items: center; /* Centra verticalmente */
+    justify-content: center; /* Centra horizontalmente */
+    gap: 30px; /* Espacio entre foto y nombre */
+    flex-wrap: wrap; /* En celular baja la foto si no cabe */
+}
+
+.foto-perfil {
+    width: 160px; /* Tamaño de la foto */
+    height: 160px;
+    object-fit: cover; /* Evita que la foto se estire si no es cuadrada */
+    border-radius: 50%; /* La hace redonda */
+    border: 4px solid var(--accent-color); /* Borde del color de tu tema */
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.3); /* Un brillo suave */
+    transition: transform 0.3s;
+}
+
+.foto-perfil:hover {
+    transform: scale(1.05); /* Efecto zoom al pasar el mouse */
+}
+
+/* Ajuste para el texto del header */
+.info-container {
+    text-align: left; /* Alinea texto a la izquierda junto a la foto */
+}
+
+/* Ajuste para móviles */
+@media (max-width: 600px) {
+    .header-content {
+        flex-direction: column; /* Pone la foto arriba del texto en celular */
+        text-align: center;
+    }
+    .info-container {
+        text-align: center;
+    }
+}

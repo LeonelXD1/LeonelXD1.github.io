@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Leonel Alessandro Oña Cevallos | Ing. de Software</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <header id="inicio">
+        <div class="header-content">
+            <div class="foto-container">
+                <img src="img/Perfil_Leo.jpg" alt="Leonel Alessandro Oña" class="foto-perfil">
+            </div>
+            
+            <div class="info-container">
+                <h1>Leonel Alessandro Oña Cevallos</h1>
+                <h2>Estudiante de Ingeniería de Software - EPN</h2>
+                <nav>
+                    <a href="https://github.com/LeonelXD1" target="_blank">GitHub</a> |
+                    <a href="http://www.linkedin.com/in/leonel-o%C3%B1a-53a97a187" target="_blank">LinkedIn</a> |
+                    <a href="mailto:alessandro231r@gmail.com">Contactar</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section id="perfil">
+        <h3>Sobre Mí</h3>
+        <p>
+            Estudiante de septimo semestre de Ingeniería de Software en la Escuela Politécnica Nacional con sólida base en Java, Python y SQL. 
+            Experiencia práctica en el desarrollo de aplicaciones de escritorio y sistemas de gestión implementando persistencia de datos (JPA/SQLite) y estándares de calidad (ISO 25010). Interesado en una posición de Pasante / Trainee para aplicar conocimientos en arquitectura de software, testing (JUnit) y metodologías ágiles (Scrum/XP) en un entorno de desarrollo real.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h3>Habilidades Técnicas</h3>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+            <div>
+                <ul>
+                    <li><strong>Lenguajes:</strong> Java, Python, SQL.</li>
+                    <li><strong>Herramientas:</strong> Git/GitHub, VS Code, IntelliJ.</li>
+                    <li><strong>Metodologías:</strong> Ágiles (XP, Scrum).</li>
+                </ul>
+            </div>
+            <div>
+                <ul>
+                    <li><strong>Idiomas:</strong>
+                        <br>🇪🇸 Español (Nativo)
+                        <br>🇺🇸 Inglés (Nivel B1)
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="proyectos">
+        <h3>Proyectos</h3>
+
+        <article class="proyecto">
+            <h4>InkHarmony (JavaFX)</h4>
+            <p class="resumen">Reproductor de música de escritorio con gestión de catálogo offline y base de datos local, simulando una experiencia de streaming.</p>
+            <div class="botones-container">
+                <a href="https://github.com/TU_USUARIO/InkHarmony" target="_blank" class="btn-codigo">&lt;/&gt; Código</a>
+                <button class="btn-detalles" onclick="abrirModal('modal-1')">Ver Detalles</button>
+                <a href="img/inkharmony-preview.jpg" target="_blank" class="btn-imagenes">📷 Fotos</a>
+            </div>
+        </article>
+
+        <article class="proyecto">
+            <h4>Gestión Intertaxis (Python)</h4>
+            <p class="resumen">Sistema administrativo visual para el control de inventario, servicios y gestión de socios de una compañía de transporte.</p>
+            <div class="botones-container">
+                <a href="img/intertaxis-preview.png" target="_blank" class="btn-imagenes">📷 Ver Imágenes</a>
+                <button class="btn-detalles" onclick="abrirModal('modal-2')">Ver Detalles</button>
+            </div>
+        </article>
+
+        <article class="proyecto">
+            <h4>Motor Gráfico 3D (OpenGL)</h4>
+            <p class="resumen">Renderizado de entorno tridimensional con cámara libre, físicas básicas y manipulación de polígonos en tiempo real.</p>
+            <div class="botones-container">
+                <a href="https://github.com/TU_USUARIO/OpenGL-Project" target="_blank" class="btn-codigo">&lt;/&gt; Código</a>
+                <button class="btn-detalles" onclick="abrirModal('modal-3')">Ver Detalles</button>
+            </div>
+        </article>
+
+        <article class="proyecto">
+            <h4>BadIceCream Remake</h4>
+            <p class="resumen">Recreación del clásico juego arcade aplicando arquitectura de software y principios sólidos de Programación Orientada a Objetos.</p>
+            <div class="botones-container">
+                <a href="https://github.com/TU_USUARIO/BadIceCream" target="_blank" class="btn-codigo">&lt;/&gt; Código</a>
+                <button class="btn-detalles" onclick="abrirModal('modal-4')">Ver Detalles</button>
+            </div>
+        </article>
+
+        <article class="proyecto">
+            <h4>Sistema Anti-Ciberdron</h4>
+            <p class="resumen">Desarrollo de software funcional enfocado estrictamente en la aplicación de la metodología ágil Extreme Programming (XP).</p>
+            <div class="botones-container">
+                <a href="img/AntCiberDron-preview.png" target="_blank" class="btn-imagenes">📷 Fotos</a>
+                <button class="btn-detalles" onclick="abrirModal('modal-5')">Ver Detalles</button>
+            </div>
+        </article>
+
+        <article class="proyecto">
+            <h4>Traductor Braille</h4>
+            <p class="resumen">Aplicación de escritorio para traducir texto natural a patrones Braille. Implementación de lógica de algoritmos y pruebas unitarias con <strong>JUnit</strong>.</p>
+            <div class="botones-container">
+                <a href="https://github.com/LeonelXD1/TraductorBraille.git" target="_blank" class="btn-codigo">&lt;/&gt; Código</a>
+                <button class="btn-detalles" onclick="abrirModal('modal-6')">Ver Detalles</button>
+                <a href="img/TraductorBraille-preview.jpg" target="_blank" class="btn-imagenes">📷 Fotos</a>
+            </div>
+        </article>
+
+        <article class="proyecto">
+            <h4>Gestión de Libros (Jakarta JPA)</h4>
+            <p class="resumen">Sistema de administración bibliotecaria con interfaz gráfica, enfocado en la implementación de persistencia de datos con Jakarta y MySQL.</p>
+            <div class="botones-container">
+                <a href="https://github.com/LeonelXD1/MiniProyecto-libros.git" target="_blank" class="btn-codigo">&lt;/&gt; Código</a>
+                <button class="btn-detalles" onclick="abrirModal('modal-7')">Ver Detalles</button>
+                <a href="img/GestionLibros-preview.jpg" target="_blank" class="btn-imagenes">📷 Fotos</a>
+            </div>
+        </article>
+
+        <article class="proyecto">
+            <h4>Sistema de apuestas - WachiturroBet</h4>
+            <p class="resumen">Desarrollo de sistema web de apuestas, implementando persistencia de datos y validaciones de negocio.</p>
+            <div class="botones-container">
+                <a href="https://github.com/SnowPoom/WachiturroBET.git" target="_blank" class="btn-codigo">&lt;/&gt; Código</a>
+                <button class="btn-detalles" onclick="abrirModal('modal-8')">Ver Detalles</button>
+            </div>
+        </article>
+
+    </section>
+
+    <div id="modal-1" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="cerrarModal('modal-1')">&times;</span>
+            <h2>InkHarmony: Detalles</h2>
+            <ul>
+                <li><strong>Stack:</strong> Java 17, JavaFX, JDBC, SQLite.</li>
+                <li><strong>Tools:</strong> Scene Builder, JLayer.</li>
+                <li><strong>Funcionalidad:</strong> CRUD completo y persistencia offline.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="modal-2" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="cerrarModal('modal-2')">&times;</span>
+            <h2>Intertaxis: Detalles</h2>
+            <ul>
+                <li><strong>Stack:</strong> Python, SQLite.</li>
+                <li><strong>Logro:</strong> Digitalización de procesos manuales de la compañía.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="modal-3" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="cerrarModal('modal-3')">&times;</span>
+            <h2>OpenGL 3D: Detalles</h2>
+            <ul>
+                <li><strong>Tecnología:</strong> OpenGL, Java.</li>
+                <li><strong>Físicas:</strong> Renderizado de polígonos y cámara 3D.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="modal-4" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="cerrarModal('modal-4')">&times;</span>
+            <h2>BadIceCream: Detalles</h2>
+            <ul>
+                <li><strong>Core:</strong> Java POO puro.</li>
+                <li><strong>Testing:</strong> JUnit para validación de lógica.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="modal-5" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="cerrarModal('modal-5')">&times;</span>
+            <h2>Anti-Ciberdron: Detalles</h2>
+            <ul>
+                <li><strong>Metodología:</strong> Extreme Programming (XP).</li>
+                <li><strong>Lenguaje:</strong> Python.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="modal-6" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="cerrarModal('modal-6')">&times;</span>
+            <h2>Traductor Braille: Detalles</h2>
+            <ul>
+                <li><strong>Backend:</strong> Java + JUnit.</li>
+                <li><strong>Algoritmo:</strong> Conversión String -> Matriz Binaria.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="modal-7" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="cerrarModal('modal-7')">&times;</span>
+            <h2>Gestión de Libros: Detalles</h2>
+            <ul>
+                <li><strong>ORM:</strong> Jakarta Persistence (JPA).</li>
+                <li><strong>DB:</strong> MySQL.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="modal-8" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="cerrarModal('modal-7')">&times;</span>
+            <h2>Sistema web de apuestas: Detalles</h2>
+            <ul>
+                <li>Java (Jakarta EE) - Arquitectura MVC.</li>
+                <li>Persistencia JPA (Hibernate).</li>
+                <li>MySQL</li>
+                <li>REST</li>
+            </ul>
+        </div>
+    </div>
+
+    <section id="educacion">
+        <h3>Formación Académica</h3>
+        <p>
+            <strong>Ingeniería de Software</strong><br>
+            Escuela Politécnica Nacional (Quito, Ecuador)<br>
+            <em>Actualmente culminando Sexto Semestre</em>
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Leonel Oña.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
